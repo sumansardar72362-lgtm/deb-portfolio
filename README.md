@@ -22,6 +22,4 @@ my skills, projects and contact information.
 
 Debendu Sardar
 
-## Credits
 
-Illustrations and skill icons generated with AI.
