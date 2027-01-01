@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Git</title>
+  <path fill="#ec4b2f" d="M29 3a4.3 4.3 0 0 1 6 0l26 26a4.3 4.3 0 0 1 0 6L35 61a4.3 4.3 0 0 1-6 0L3 35a4.3 4.3 0 0 1 0-6z"/>
+  <path fill="none" stroke="#fff" stroke-width="4" d="m21 10 24 24M31 20v25"/>
+  <g fill="#fff"><circle cx="31" cy="20" r="5"/><circle cx="45" cy="34" r="5"/><circle cx="31" cy="45" r="5"/></g>
+</svg>
