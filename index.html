@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Deb Sardar | Web Developer</title>
+    <meta
+      name="description"
+      content="Deb Sardar’s web development portfolio, featuring a task planner and a weather dashboard."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="deb-sardar-top">
+    <header>
+      <a class="deb-sardar-signature" href="#deb-sardar-top">Deb Sardar</a>
+      <nav aria-label="Main navigation">
+        <a href="#deb-sardar-about">About</a>
+        <a href="#deb-sardar-work">Projects</a>
+        <a href="#deb-sardar-skills">Skills</a>
+        <a href="#deb-sardar-contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section id="deb-sardar-about">
+        <div>
+          <h1>Hi, I’m <em>Debendu.</em></h1>
+          <p class="deb-sardar-bio">
+            I’m a web developer learning by building small things I use, like a place to plan my day
+            and a way to check the weather before heading out.
+          </p>
+          <div class="deb-sardar-actions">
+            <a href="#deb-sardar-work">View projects <span aria-hidden="true">↓</span></a>
+            <a href="#deb-sardar-contact">Get in touch</a>
+          </div>
+        </div>
+        <img
+          src="images\WhatsApp Image 2027-01-01 at 12.09.40 PM.jpeg"
+          width="1448"
+          height="1086"
+          alt="Ink sketch of a laptop, a notebook, an orange mug and a potted plant"
+        />
+      </section>
+      <section id="deb-sardar-work">
+        <h2>Selected <em>projects</em></h2>
+        <div class="deb-sardar-grid">
+          <article class="deb-sardar-tasks">
+            <div class="deb-sardar-title">
+              <h3>Dayfold</h3>
+              <button
+                type="button"
+                popovertarget="deb-sardar-tasks-view"
+                aria-label="Preview Dayfold"
+                class="deb-sardar-open"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" />
+                </svg>
+              </button>
+            </div>
+            <p>A daily planner that keeps track of unfinished tasks.</p>
+            <div class="deb-sardar-devices" aria-hidden="true">
+              <div class="deb-sardar-browser"><img src="images/tasks.webp" alt="" /></div>
+              <div class="deb-sardar-phone"><img src="images/tasks-mobile.png" alt="" /></div>
+            </div>
+            <div
+              class="deb-sardar-modal"
+              id="deb-sardar-tasks-view"
+              popover="auto"
+              role="dialog"
+              aria-labelledby="deb-sardar-tasks-heading"
+            >
+              <div class="deb-sardar-title">
+                <h3 id="deb-sardar-tasks-heading">Dayfold</h3>
+                <button
+                  type="button"
+                  class="deb-sardar-close"
+                  popovertarget="deb-sardar-tasks-view"
+                  popovertargetaction="hide"
+                  aria-label="Close Dayfold preview"
+                  autofocus
+                >
+                  ×
+                </button>
+              </div>
+              <p class="deb-sardar-tech">JavaScript · Local storage</p>
+              <p>
+                Tick off a task and the progress ring updates. The list and completion status are
+                saved in your browser, so you can pick up where you left off.
+              </p>
+              <div class="deb-sardar-switch" role="radiogroup" aria-label="Screenshot size">
+                <label
+                  ><input
+                    type="radio"
+                    name="deb-sardar-tasks-device"
+                    checked
+                    value="desktop"
+                  />Desktop</label
+                >
+                <label
+                  ><input type="radio" name="deb-sardar-tasks-device" value="mobile" />Mobile</label
+                >
+              </div>
+              <img
+                class="deb-sardar-wide"
+                src="images/tasks.webp"
+                alt="Task planner with two of four tasks complete on desktop"
+              />
+              <img
+                class="deb-sardar-narrow"
+                src="images/tasks-mobile.png"
+                alt="Task planner with two of four tasks complete on mobile"
+              />
+            </div>
+          </article>
+          <article class="deb-sardar-weather">
+            <div class="deb-sardar-title">
+              <h3>Ridgeline</h3>
+              <button
+                type="button"
+                popovertarget="deb-sardar-weather-view"
+                aria-label="Preview Ridgeline"
+                class="deb-sardar-open"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" />
+                </svg>
+              </button>
+            </div>
+            <p>A city weather search with a five-day forecast.</p>
+            <div class="deb-sardar-devices" aria-hidden="true">
+              <div class="deb-sardar-browser"><img src="images/weather.webp" alt="" /></div>
+              <div class="deb-sardar-phone"><img src="images/weather-mobile.png" alt="" /></div>
+            </div>
+            <div
+              class="deb-sardar-modal"
+              id="deb-sardar-weather-view"
+              popover="auto"
+              role="dialog"
+              aria-labelledby="deb-sardar-weather-heading"
+            >
+              <div class="deb-sardar-title">
+                <h3 id="deb-sardar-weather-heading">Ridgeline</h3>
+                <button
+                  type="button"
+                  class="deb-sardar-close"
+                  popovertarget="deb-sardar-weather-view"
+                  popovertargetaction="hide"
+                  aria-label="Close Ridgeline preview"
+                  autofocus
+                >
+                  ×
+                </button>
+              </div>
+              <p class="deb-sardar-tech">Fetch API · Open-Meteo</p>
+              <p>
+                A city search first finds the coordinates, then requests the weather. If a new
+                search fails, the last forecast stays visible alongside an error message.
+              </p>
+              <div class="deb-sardar-switch" role="radiogroup" aria-label="Screenshot size">
+                <label
+                  ><input
+                    type="radio"
+                    name="deb-sardar-weather-device"
+                    checked
+                    value="desktop"
+                  />Desktop</label
+                >
+                <label
+                  ><input
+                    type="radio"
+                    name="deb-sardar-weather-device"
+                    value="mobile"
+                  />Mobile</label
+                >
+              </div>
+              <img
+                class="deb-sardar-wide"
+                src="images/weather.webp"
+                alt="Kolkata weather and five-day forecast on desktop"
+              />
+              <img
+                class="deb-sardar-narrow"
+                src="images/weather-mobile.png"
+                alt="Kolkata weather and five-day forecast on mobile"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="deb-sardar-skills">
+        <h2>My <em>skills</em></h2>
+        <ul>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>HTML5</h3>
+            <p>Semantic pages</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>CSS Grid</h3>
+            <p>Responsive layouts</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>JavaScript</h3>
+            <p>Interactive features</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>REST APIs</h3>
+            <p>Live data</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>Git</h3>
+            <p>Version control</p>
+          </li>
+        </ul>
+      </section>
+      <section id="deb-sardar-contact">
+        <h2>Get in <em>touch.</em></h2>
+        <div>
+          <a href="mailto:ss1324759@gmail.com">ss1324759@gmail.com</a>
+          <a href="https://github.com/sumansardar72362-lgtm/">GitHub</a>
+          <a href="https://www.linkedin.com/in/debendu-sardar-aa8235401/">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+    <footer>© Debendu Sardar<a href="#deb-sardar-top">Back to top ↑</a></footer>
+  </body>
+</html>

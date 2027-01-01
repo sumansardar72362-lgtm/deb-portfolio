@@ -1,0 +1,592 @@
+@font-face {
+  font-family: Lora;
+  src: url("fonts/lora.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lora;
+  src: url("fonts/lora-italic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("fonts/source-sans-3.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Caveat;
+  src: url("fonts/caveat.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  --paper: #fffcf6;
+  --ink: #241f1b;
+  --accent: #be420b;
+  --muted: #534c43;
+  --line: #dcd5c9;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1.25rem;
+}
+body {
+  width: min(87%, 1100px);
+  margin: 0 auto;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    400 1.125rem/1.6 "Source Sans 3",
+    Arial,
+    sans-serif;
+}
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: Lora, Georgia, serif;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+em {
+  color: var(--accent);
+  font-weight: 500;
+}
+p {
+  color: var(--muted);
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a {
+  transition:
+    color 0.18s,
+    background-color 0.18s;
+  cursor: pointer;
+}
+a:hover {
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 3px solid #2356ad;
+  outline-offset: 5px;
+}
+header,
+nav,
+footer,
+.deb-sardar-actions,
+#deb-sardar-contact div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.deb-sardar-signature {
+  font:
+    700 2.45rem/1.2 Caveat,
+    cursive;
+  transform: rotate(-4deg);
+}
+nav {
+  gap: clamp(1rem, 3vw, 2.6rem);
+}
+nav a,
+footer a,
+#deb-sardar-contact a,
+.deb-sardar-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  font-weight: 600;
+}
+nav a {
+  font-size: 1.06rem;
+}
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#deb-sardar-about {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 5%;
+  align-items: center;
+  padding: clamp(3.6rem, 6.2vw, 6rem) 0;
+}
+#deb-sardar-about img {
+  mix-blend-mode: multiply;
+}
+h1 {
+  font-size: clamp(3.8rem, 7vw, 6.3rem);
+  line-height: 1.14;
+}
+.deb-sardar-bio {
+  font-size: clamp(1.18rem, 1.58vw, 1.38rem);
+  line-height: 1.58;
+  max-width: 39ch;
+  margin: 1.3rem 0 2rem;
+  text-wrap: pretty;
+}
+.deb-sardar-actions {
+  justify-content: flex-start;
+  gap: 1.9rem;
+}
+.deb-sardar-actions a:first-child {
+  background: var(--ink);
+  color: white;
+  border-radius: 9px;
+  padding: 0.78rem 1.45rem;
+  gap: 1rem;
+}
+.deb-sardar-actions a:first-child:hover {
+  background: var(--accent);
+}
+.deb-sardar-actions a:last-child,
+#deb-sardar-contact a {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+}
+section + section,
+footer {
+  border-top: 1px solid var(--line);
+}
+section + section {
+  padding: 3.2rem 0;
+}
+h2 {
+  font-size: clamp(2rem, 3.3vw, 2.65rem);
+}
+#deb-sardar-contact {
+  padding: 4.5rem 0;
+}
+#deb-sardar-contact h2 {
+  font-size: clamp(2.8rem, 5.3vw, 4.8rem);
+}
+#deb-sardar-contact div {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin-top: 1.15rem;
+}
+footer {
+  padding: 1.1rem 0;
+  font-size: 1rem;
+  color: var(--muted);
+}
+@media (max-width: 925px) {
+  .deb-sardar-actions {
+    gap: 1.2rem;
+  }
+  #deb-sardar-about {
+    gap: 3%;
+  }
+}
+@media (max-width: 700px) {
+  body {
+    width: 89%;
+    font-size: 1.065rem;
+  }
+  header {
+    display: block;
+    padding: 0.85rem 0 0.35rem;
+  }
+  .deb-sardar-signature {
+    display: inline-block;
+    font-size: 2.1rem;
+  }
+  nav {
+    margin-top: 0.5rem;
+    gap: 6px;
+  }
+  nav a {
+    font-size: 1rem;
+  }
+  #deb-sardar-about {
+    grid-template-columns: 1fr;
+    gap: 2.1rem;
+  }
+  #deb-sardar-about {
+    padding: 2.8rem 0 2.5rem;
+  }
+  h1 {
+    font-size: clamp(2.95rem, 12.8vw, 4.8rem);
+  }
+  .deb-sardar-bio {
+    font-size: 1.18rem;
+    margin: 1rem 0 1.55rem;
+  }
+  .deb-sardar-actions {
+    gap: 1.15rem;
+    flex-wrap: wrap;
+  }
+  .deb-sardar-actions a:first-child {
+    padding: 0.7rem 1.05rem;
+    gap: 0.65rem;
+  }
+  #deb-sardar-about img {
+    width: min(94%, 390px);
+    margin: auto;
+  }
+  section + section,
+  #deb-sardar-contact {
+    padding: 2.3rem 0;
+  }
+}
+
+.deb-sardar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.5vw, 2rem);
+  margin-top: 2rem;
+}
+article {
+  --wash: #ece7fa;
+  --stroke: #dcd3ef;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1.25rem, 2.4vw, 2.15rem);
+  padding-bottom: 0;
+  background: var(--wash);
+  border: 1px solid var(--stroke);
+  border-radius: 24px;
+}
+.deb-sardar-weather {
+  --wash: #e0ecf6;
+  --stroke: #cedfec;
+}
+.deb-sardar-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+h3 {
+  font-size: clamp(1.65rem, 2.7vw, 2.25rem);
+}
+article > p {
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  color: #433e49;
+  max-width: 34ch;
+  line-height: 1.36;
+  margin-top: 0.48rem;
+  text-wrap: balance;
+}
+button {
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+}
+.deb-sardar-open,
+.deb-sardar-close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 1px solid #241f1b26;
+  background: var(--paper);
+  padding: 0;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font:
+    1.5rem/1 Arial,
+    sans-serif;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+.deb-sardar-open:after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  z-index: 3;
+}
+.deb-sardar-open:hover,
+.deb-sardar-close:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+article:has(.deb-sardar-open:focus-visible) {
+  outline: 3px solid #2356ad;
+  outline-offset: 4px;
+}
+.deb-sardar-devices {
+  position: relative;
+  margin: clamp(1.8rem, 3vw, 2.8rem) auto 0;
+  aspect-ratio: 1.77;
+}
+.deb-sardar-browser,
+.deb-sardar-phone {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 11px;
+  transition: transform 0.32s ease;
+  box-shadow:
+    0 15px 27px #38305026,
+    0 2px 5px #44355d19;
+}
+.deb-sardar-browser {
+  width: 94%;
+  left: 0;
+  top: 0;
+  padding-top: 6%;
+  background: white;
+  border: 1px solid #211e301c;
+}
+.deb-sardar-browser:before {
+  position: absolute;
+  content: "";
+  background: #e08060;
+  top: 4.3%;
+  left: 4%;
+  width: 1.65%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    0.65em 0 #ecc26d,
+    1.3em 0 #86b69c;
+  font-size: clamp(11px, 1.4vw, 18px);
+}
+.deb-sardar-browser img {
+  border-top: 1px solid #1b102413;
+}
+.deb-sardar-phone {
+  width: 26%;
+  right: 0;
+  top: 11%;
+  border: clamp(3px, 0.33vw, 5px) solid #272425;
+  border-radius: clamp(10px, 1.45vw, 20px);
+  box-sizing: content-box;
+}
+.deb-sardar-phone img {
+  border-radius: inherit;
+}
+@media (hover: hover) {
+  article:has(.deb-sardar-open:hover) .deb-sardar-browser {
+    transform: translateY(-6px);
+  }
+  article:has(.deb-sardar-open:hover) .deb-sardar-phone {
+    transform: translateY(-12px);
+  }
+}
+.deb-sardar-modal {
+  width: min(92%, 820px);
+  max-height: 90dvh;
+  overflow: auto;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 20px;
+  padding: clamp(1rem, 3vw, 2rem);
+  box-shadow: 0 22px 100px #21191655;
+}
+.deb-sardar-modal::backdrop {
+  background: #2219108c;
+  backdrop-filter: blur(4px);
+}
+.deb-sardar-modal p {
+  font-size: 1.03rem;
+  line-height: 1.45;
+}
+.deb-sardar-modal .deb-sardar-tech {
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0.2rem 0 0.65rem;
+}
+.deb-sardar-modal img {
+  max-height: 48dvh;
+  object-fit: contain;
+  background: var(--wash);
+  border-radius: 12px;
+}
+.deb-sardar-switch {
+  display: flex;
+  align-items: center;
+  margin: 1rem auto;
+  gap: 2px;
+  background: var(--wash);
+  padding: 3px;
+  width: fit-content;
+  border-radius: 30px;
+}
+.deb-sardar-switch label {
+  position: relative;
+  border-radius: 24px;
+  padding: 0.55rem 1.15rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  min-height: 44px;
+}
+.deb-sardar-switch input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.deb-sardar-switch label:has(:checked) {
+  background: var(--ink);
+  color: #fff;
+}
+.deb-sardar-switch label:has(:focus-visible) {
+  outline: 3px solid #2356ad;
+  outline-offset: 3px;
+}
+.deb-sardar-narrow,
+.deb-sardar-modal:has([value="mobile"]:checked) .deb-sardar-wide {
+  display: none;
+}
+.deb-sardar-modal:has([value="mobile"]:checked) .deb-sardar-narrow {
+  display: block;
+}
+body:has(:popover-open) {
+  overflow: hidden;
+}
+#deb-sardar-skills ul {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding: 0;
+  list-style: none;
+  gap: 0;
+  margin: 2.6rem 0 0.75rem;
+}
+#deb-sardar-skills li {
+  padding: 0.2rem 0.6rem;
+  text-align: center;
+}
+#deb-sardar-skills li + li {
+  border-left: 1px solid var(--line);
+}
+#deb-sardar-skills span {
+  background: url("images/skills.webp") 0 50% / 500% auto no-repeat;
+  display: block;
+  width: clamp(64px, 6.4vw, 86px);
+  aspect-ratio: 0.91;
+  margin: 0 auto 1.2rem;
+  mix-blend-mode: multiply;
+  transition: transform 0.25s;
+}
+#deb-sardar-skills li:nth-child(2) span {
+  background-position-x: 25%;
+}
+#deb-sardar-skills li:nth-child(3) span {
+  background-position-x: 50%;
+}
+#deb-sardar-skills li:nth-child(4) span {
+  background-position-x: 75%;
+}
+#deb-sardar-skills li:nth-child(5) span {
+  background-position-x: 100%;
+}
+#deb-sardar-skills li:hover span {
+  transform: rotate(-6deg) translateY(-4px);
+}
+#deb-sardar-skills h3 {
+  font-size: clamp(1.15rem, 1.75vw, 1.42rem);
+  font-weight: 600;
+}
+#deb-sardar-skills p {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin-top: 0.45rem;
+}
+@media (max-width: 860px) {
+  #deb-sardar-skills p {
+    font-size: 0.95rem;
+  }
+  .deb-sardar-open {
+    width: 44px;
+    height: 44px;
+  }
+}
+@media (max-width: 700px) {
+  .deb-sardar-grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    margin-top: 1.4rem;
+  }
+  article {
+    border-radius: 18px;
+  }
+  article > p {
+    font-size: 1.06rem;
+  }
+  #deb-sardar-skills ul {
+    grid-template-columns: 1fr;
+    margin: 1rem 0 0;
+  }
+  #deb-sardar-skills li {
+    display: grid;
+    grid-template-columns: 66px 1fr;
+    column-gap: 1rem;
+    row-gap: 3px;
+    text-align: left;
+    align-items: center;
+    padding: 0.95rem 0;
+  }
+  #deb-sardar-skills span {
+    width: 52px;
+    margin: auto;
+    grid-row: 1/3;
+  }
+  #deb-sardar-skills li + li {
+    border-left: 0;
+    border-top: 1px dashed var(--line);
+  }
+  #deb-sardar-skills h3 {
+    align-self: end;
+    font-size: 1.24rem;
+  }
+  #deb-sardar-skills p {
+    margin: 0;
+    align-self: start;
+    font-size: 1rem;
+  }
+  .deb-sardar-phone {
+    border-radius: 13px;
+  }
+  .deb-sardar-browser {
+    border-radius: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+  .deb-sardar-browser,
+  .deb-sardar-phone,
+  #deb-sardar-skills li:hover span {
+    transform: none !important;
+  }
+}
