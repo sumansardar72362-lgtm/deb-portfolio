@@ -20,7 +20,7 @@ my skills, projects and contact information.
 
 ## Author
 
-Deb Sardar
+Debendu Sardar
 
 ## Credits
 
