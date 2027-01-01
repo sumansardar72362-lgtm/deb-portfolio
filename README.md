@@ -1,4 +1,4 @@
-# Debbendu Sardar | Personal Portfolio
+# Debendu Sardar | Personal Portfolio
 
 A responsive personal portfolio website showcasing
 my skills, projects and contact information.
